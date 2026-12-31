@@ -1,0 +1,7 @@
+episode,label,check,detail
+episode_000000,place_release,gap,"move -> place_release: 2 frame(s), 0.07 s (frames 216-217)"
+episode_000001,grasp,gap,"reach -> grasp: 1 frame(s), 0.03 s (frames 119-119)"
+episode_000001,return,gap,"place_release -> return: 2 frame(s), 0.07 s (frames 194-195)"
+episode_000004,place_release,gap,"move -> place_release: 1 frame(s), 0.03 s (frames 128-128)"
+episode_000018,grasp,gap,"reach -> grasp: 8 frame(s), 0.27 s (frames 84-91)"
+episode_000018,return,gap,"place_release -> return: 1 frame(s), 0.03 s (frames 153-153)"
