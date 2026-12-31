@@ -1,0 +1,13 @@
+﻿episode,label,frames_before,frames_after,start_ok,end_ok,issue,decision
+episode_000000,move,178-215,178-215,Y,Y,none,no change
+episode_000000,place_release,218-236,218-236,Y,Y,none,no change
+episode_000001,reach,40-118,40-118,Y,Y,none,no change
+episode_000001,place_release,180-193,180-193,Y,Y,none,no change
+episode_000009,reach,36-77,35-77,N,Y,gripper already moving slowly at 35,corrected
+episode_000010,reach,27-90,27-93,Y,N,arm still moving toward the brick in the gap; gap 91-95 removed,corrected
+episode_000010,grasp,96-104,94-104,N,Y,grasp starts right after reach; gap 91-95 removed,corrected
+episode_000010,return,159-189,159-190,Y,N,arm settles back at 190; later sway stays unlabeled (rule 6),corrected
+episode_000016,reach,27-69,18-69,N,Y,start frame too late,corrected
+episode_000017,reach,57-113,48-113,N,Y,start frame too late,corrected
+episode_000018,grasp,94-105,92-105,N,Y,grasp starts earlier,corrected
+episode_000019,grasp,75-87,75-87,Y,Y,none,no change (74/75 boundary OK)
