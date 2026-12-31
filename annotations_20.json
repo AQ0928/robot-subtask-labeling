@@ -600,7 +600,7 @@
     {
       "ranges": [
         {
-          "start": 36,
+          "start": 35,
           "end": 77
         }
       ],
@@ -656,8 +656,8 @@
   "annotator": 1,
   "annotation_id": 10,
   "created_at": "2026-12-28T16:11:26.851221Z",
-  "updated_at": "2026-12-28T16:11:26.851260Z",
-  "lead_time": 113.67
+  "updated_at": "2026-12-31T20:32:36.395360Z",
+  "lead_time": 296.846
 },
 {
   "video": "\/data\/local-files\/?d=videos%5Cepisode_000010.mp4",
@@ -667,7 +667,7 @@
       "ranges": [
         {
           "start": 27,
-          "end": 90
+          "end": 93
         }
       ],
       "timelinelabels": [
@@ -677,7 +677,7 @@
     {
       "ranges": [
         {
-          "start": 96,
+          "start": 94,
           "end": 104
         }
       ],
@@ -711,7 +711,7 @@
       "ranges": [
         {
           "start": 159,
-          "end": 189
+          "end": 190
         }
       ],
       "timelinelabels": [
@@ -722,8 +722,8 @@
   "annotator": 1,
   "annotation_id": 11,
   "created_at": "2026-12-28T20:04:39.689838Z",
-  "updated_at": "2026-12-28T20:04:39.689893Z",
-  "lead_time": 13992.039
+  "updated_at": "2026-12-31T20:52:58.645430Z",
+  "lead_time": 14497.886999999999
 },
 {
   "video": "\/data\/local-files\/?d=videos%5Cepisode_000011.mp4",
@@ -1062,7 +1062,7 @@
     {
       "ranges": [
         {
-          "start": 27,
+          "start": 18,
           "end": 69
         }
       ],
@@ -1118,8 +1118,8 @@
   "annotator": 1,
   "annotation_id": 17,
   "created_at": "2026-12-28T20:33:22.069739Z",
-  "updated_at": "2026-12-28T20:33:22.069775Z",
-  "lead_time": 123.872
+  "updated_at": "2026-12-31T20:37:12.186246Z",
+  "lead_time": 156.609
 },
 {
   "video": "\/data\/local-files\/?d=videos%5Cepisode_000017.mp4",
@@ -1128,7 +1128,7 @@
     {
       "ranges": [
         {
-          "start": 57,
+          "start": 48,
           "end": 113
         }
       ],
@@ -1184,8 +1184,8 @@
   "annotator": 1,
   "annotation_id": 18,
   "created_at": "2026-12-28T20:42:00.646776Z",
-  "updated_at": "2026-12-28T20:42:00.646835Z",
-  "lead_time": 517.756
+  "updated_at": "2026-12-31T20:38:56.883909Z",
+  "lead_time": 550.672
 },
 {
   "video": "\/data\/local-files\/?d=videos%5Cepisode_000018.mp4",
@@ -1205,7 +1205,7 @@
     {
       "ranges": [
         {
-          "start": 94,
+          "start": 92,
           "end": 105
         }
       ],
@@ -1250,8 +1250,8 @@
   "annotator": 1,
   "annotation_id": 19,
   "created_at": "2026-12-28T20:52:53.319375Z",
-  "updated_at": "2026-12-28T20:52:53.319452Z",
-  "lead_time": 651.761
+  "updated_at": "2026-12-31T20:40:39.836339Z",
+  "lead_time": 705.836
 },
 {
   "video": "\/data\/local-files\/?d=videos%5Cepisode_000019.mp4",
